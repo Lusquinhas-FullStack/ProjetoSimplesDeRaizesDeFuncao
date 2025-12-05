@@ -1,0 +1,78 @@
+package main;
+
+import java.util.Scanner;
+
+public class classizinha {
+
+	public static void main(String[] args) {
+		
+	Scanner ler = new Scanner(System.in);
+    float a;
+	float b;
+	float c;
+	float x1;
+	float x2;
+	float delta;
+	//variáveis
+	
+	System.out.println("Essa é uma equação do segundo grau!!!!Por favor,digite agora:");
+	System.out.println("Valor de A");
+	a=ler.nextFloat();
+	System.out.println("Valor de B");
+	b=ler.nextFloat();
+	System.out.println("Valor de C");
+	c=ler.nextFloat();
+	
+	delta= (float) (Math.pow(b, 2)-4*a*c);
+	
+	/*switch (delta) {
+	
+	case delta<0 :
+       System.out.println("Não existe raíz para esta função!!!!!");	
+	   break;
+	   
+	case 0:
+		 
+		x1 = -b/(2*a);
+		System.out.println("Existe 1 valor para essa função,e ele é: "+ x1);	
+		 break;
+		 
+	case delta >0:
+		x1=(-b+Math.sqrt(delta))/2 * a;
+		x2=(-b-Math.sqrt(delta))/2 * a;
+		 System.out.println("Existem 2 valores para essa função,e eles são: "+ x1 + "e " + x2);	
+	 break;
+	 
+	 default :
+		 System.out.println("Algo deu errado!");	
+		 break;
+		 */
+	
+	if (delta<0) {
+		
+		 System.out.println("Não existe raíz para esta função!!!!!");	
+		
+	}
+	else if ( delta == 0 ) {
+		
+		x1 = -b/(2*a);
+		System.out.println("Existe 1 valor para essa função,e ele é: "+ x1);	
+	}
+	else if (delta>0) {
+		
+		x1=(float) ((-b+Math.sqrt(delta))/2 * a);
+		x2=(float) ((-b-Math.sqrt(delta))/2 * a);
+		 System.out.println("Existem 2 valores para essa função,e eles são: "+ x1 + "e " + x2);	
+
+		
+	}
+	else {
+		
+		 System.out.println("Algo deu errado!");	
+	
+	}
+	
+	
+	}
+
+}
